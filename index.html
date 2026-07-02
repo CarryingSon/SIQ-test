@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="sl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#003c58">
+    <title>GEN-I</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="cookie" data-cookie>
+      <div class="cookie__text">
+        To spletno mesto uporablja piškotke. S piškotki zagotavljamo delovanje spletne strani, enostavnejši pregled vsebin, spremljanje statistike ogleda za vsak dan, boljšo uporabniško izkušnjo in napredno oglaševanje.
+      </div>
+      <div class="cookie__actions">
+        <button class="btn btn--green" type="button" data-cookie-accept>Sprejmite vse</button>
+        <button class="cookie__link" type="button" data-cookie-settings>Nastavitve piškotkov</button>
+        <a class="cookie__link" href="https://gen-i.si/pravila-za-piskotke/">Politika piškotkov</a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header__inner">
+        <a class="logo" href="#" aria-label="GEN-I">
+          <img src="https://gen-i.si/icons/geni_logo.svg" alt="Gen-i">
+        </a>
+
+        <nav class="desktop-nav" aria-label="Glavna navigacija">
+          <ul>
+            <li>
+              <a href="#">Dom</a>
+              <div class="mega">
+                <a href="#">Električna energija</a>
+                <a href="#">Zemeljski plin</a>
+                <a href="#">Trajnostne rešitve</a>
+                <a href="#">Sončne elektrarne</a>
+              </div>
+            </li>
+            <li>
+              <a href="#">Podjetja</a>
+              <div class="mega">
+                <a href="#">Električna energija</a>
+                <a href="#">Zemeljski plin</a>
+                <a href="#">Velika podjetja in industrija</a>
+                <a href="#">Energetska samooskrba</a>
+              </div>
+            </li>
+            <li>
+              <a href="#">Podpora</a>
+              <div class="mega">
+                <a href="#">Električna energija</a>
+                <a href="#">Zemeljski plin</a>
+                <a href="#">Trajnostne storitve</a>
+              </div>
+            </li>
+            <li>
+              <a href="#">O GEN-I</a>
+              <div class="mega">
+                <a href="#">Naša zgodba</a>
+                <a href="#">O nas</a>
+                <a href="#">Trajnostni razvoj</a>
+                <a href="#">Medijsko središče</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__tools">
+          <button class="icon-button" type="button" aria-label="Iskanje">
+            <img src="https://gen-i.si/icons/search_icon.svg" alt="">
+          </button>
+          <a class="portal-link" href="https://moj.gen-i.si/">
+            <img src="https://gen-i.si/icons/user_icon.svg" alt="">
+            <span>Moj gen-i</span>
+          </a>
+          <button class="menu-toggle" type="button" aria-label="Meni" data-menu-toggle>
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" data-mobile-menu>
+        <a href="#">Dom</a>
+        <a href="#">Podjetja</a>
+        <a href="#">Podpora</a>
+        <a href="#">O GEN-I</a>
+        <a href="https://moj.gen-i.si/">Moj gen-i</a>
+      </div>
+    </header>
+
+    <aside class="floater" aria-label="Hitre povezave">
+      <button class="floater__item" type="button" data-panel="grid">
+        <img src="https://gen-i.si/icons/Ikona_omreznina.svg" alt="">
+        <span>Omrežnina</span>
+      </button>
+      <button class="floater__item" type="button" data-panel="supplier">
+        <img src="https://gen-i.si/icons/floater_icon_2.svg" alt="">
+        <span>Zamenjajte dobavitelja</span>
+      </button>
+      <button class="floater__item" type="button" data-panel="savings">
+        <img src="https://gen-i.si/icons/Ikona_izracunajte%20prihranek_1.svg" alt="">
+        <span>Izračunajte prihranek</span>
+      </button>
+      <button class="floater__item" type="button" data-panel="contact">
+        <img src="https://gen-i.si/icons/floater_icon_3.svg" alt="">
+        <span>Naš kontakt</span>
+      </button>
+
+      <div class="floater-panel" data-floater-panel>
+        <button class="floater-panel__back" type="button" data-panel-close>Nazaj</button>
+        <div class="floater-panel__content is-active" data-panel-content="grid">
+          <h5>Omrežnina</h5>
+          <p>Oktobra 2024 je stopil v veljavo nov način obračunavanja energije. Preberite si več o spremembah, ki jih prinaša.</p>
+          <a class="btn btn--green" href="#">Preverite spremembe</a>
+        </div>
+        <div class="floater-panel__content" data-panel-content="supplier">
+          <h5>Zamenjajte dobavitelja</h5>
+          <p>Vse potrebno za menjavo ali izbiro dobavitelja v vašem imenu naredimo mi. Vi nam posredujete le svoje podatke in izberete način za podpis pogodbe.</p>
+          <a class="btn btn--green" href="#">Pridružite se nam</a>
+        </div>
+        <div class="floater-panel__content" data-panel-content="savings">
+          <h5>Izračunajte prihranek</h5>
+          <p>Svoje prihranke lahko hitro in enostavno izračunate kar sami z uporabo našega spletnega kalkulatorja.</p>
+          <a class="btn btn--green" href="#">Preverite prihranek</a>
+        </div>
+        <div class="floater-panel__content" data-panel-content="contact">
+          <h5>Naš kontakt</h5>
+          <a class="phone" href="tel:0801558">
+            <img src="https://gen-i.si/icons/icon_phone.svg" alt="">
+            <img src="https://gen-i.si/icons/phone_number.svg" alt="080 1558">
+          </a>
+          <p>Ponedeljek-petek: od 8. do 20. ure<br>Sobota: od 8. do 14. ure<br>Nedelja in prazniki: zaprto</p>
+          <a class="mail" href="mailto:elektrika@gen-i.si">elektrika@gen-i.si</a>
+          <a class="mail" href="mailto:plin@gen-i.si">plin@gen-i.si</a>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__inner">
+          <h1>Oblikujemo<span class="desktop-space"> </span><br class="mobile-only">brezogljično<br>prihodnost<span class="desktop-space"> </span><br class="mobile-only">in varujemo<br>planet</h1>
+          <p>100 % elektrika brez CO<sub>2</sub>, dostopna vsem.</p>
+          <a class="btn btn--green" href="#">Več o elektriki brez CO<sub>2</sub></a>
+        </div>
+        <a class="scroll-cue" href="#page-content" aria-label="Pomik navzdol">
+          <img src="https://gen-i.si/icons/scroll.svg" alt="">
+        </a>
+      </section>
+
+      <section class="future" id="page-content">
+        <img class="middle-gradient" src="https://gen-i.si/icons/banner_gradient_middle_krajsi.png" alt="">
+        <div class="container future__grid">
+          <div class="future__copy">
+            <h2>Spremenite<br>prihodnost z nami</h2>
+            <h5>Skupaj lahko delamo velike korake</h5>
+            <p>Vsak od nas je odgovoren za ukrepanje proti podnebnim spremembam. V GEN-I od začetka leta 2021 svojim odjemalcem dobavljamo zgolj elektriko, ki ne povzroča izpustov CO<sub>2</sub>. S prehodom na čistejše vire energije zmanjšujemo ogljični odtis in omogočamo, da lahko vsak dom, pisarna in industrija prispeva k zmanjševanju segrevanja ozračja in varovanju našega planeta.</p>
+          </div>
+
+          <div class="stats-orbit" aria-label="Kazalniki">
+            <div class="orbit orbit--soft"></div>
+            <div class="orbit orbit--main">
+              <div class="stat stat--one"><strong>4,82</strong><span>Ocena zadovoljstva strank</span></div>
+              <div class="stat stat--two"><strong>10.000</strong><span>Mikro sončnih elektrarn</span></div>
+              <div class="stat stat--three"><strong>100 %</strong><span>Elektrika brez CO<sub>2</sub></span></div>
+              <div class="stat stat--four"><strong>1,6</strong><span>Mio ton prihranjenega CO<sub>2</sub></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services">
+        <div class="container services__grid">
+          <article class="service-card">
+            <img src="https://gen-i.si/media/baya50nk/service_icon_1.svg" alt="">
+            <h3><a href="#">Trajnostni razpis Obet za planet</a></h3>
+            <p>S (so)financiranjem spodbujamo in nagrajujemo trajnostne projekte, ki imajo pozitiven vpliv na širšo družbo in okolje.</p>
+            <a class="arrow-link" href="#">Preberite več</a>
+          </article>
+          <article class="service-card">
+            <img src="https://gen-i.si/media/rmrhdpf5/service_icon_2.svg" alt="">
+            <h3><a href="#">Brezogljično in trajnostno</a></h3>
+            <p>Naš osnovni cilj je skrb za odjemalce in zeleno prihodnost. Zato vam dobavljamo izključno elektriko brez CO<sub>2</sub>.</p>
+            <a class="arrow-link" href="#">Preverite prednosti naše ponudbe</a>
+          </article>
+          <article class="service-card">
+            <img src="https://gen-i.si/media/udymegyv/icon_list_1.svg" alt="">
+            <h3><a href="#">Odjemalci na prvem mestu</a></h3>
+            <p>Vse naše aktivnosti, razvoj in trud so namenjeni vam, odjemalcem. Ponosni smo, da v nas prepoznavate najbolj zaupanja vredno blagovno znamko.</p>
+            <a class="arrow-link" href="#">Spoznajte naše aktivnosti</a>
+          </article>
+          <article class="service-card">
+            <img src="https://gen-i.si/media/x3nhple0/ikona-15-let-za-na-spletno-stran_ikona-15-let.svg" alt="">
+            <h3><a href="#">15 let pametne energije</a></h3>
+            <p>V letu 2024 smo praznovali že 15. letnico dobave električne energije in oskrbe gospodinjskih ter malih poslovnih odjemalcev.</p>
+            <a class="arrow-link" href="#">Preberite več</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="energy">
+        <div class="container">
+          <h2>Elektrika brez CO<sub>2</sub></h2>
+          <div class="energy__intro">
+            <p>Izbira dobavitelja električne energije je lahko tudi odločitev za lepo, zeleno prihodnost. Pri nas ne izberete le brezogljične elektrike. Izberete lahko vir, iz katerega je ta proizvedena.</p>
+            <div class="energy__links">
+              <a class="arrow-link" href="#">Elektrika za dom</a>
+              <a class="arrow-link" href="#">Elektrika za podjetje</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="energy-cards">
+          <article class="energy-card">
+            <img src="https://gen-i.si/media/cg0in4jc/viri-energije-sonce.png" alt="Sonce">
+            <div><span>100 %</span><strong>Sonce</strong></div>
+          </article>
+          <article class="energy-card">
+            <img src="https://gen-i.si/media/g0tp4vmu/viri-energije-vode.png" alt="Voda">
+            <div><span>100 %</span><strong>Voda</strong></div>
+          </article>
+          <article class="energy-card">
+            <img src="https://gen-i.si/media/o3inpnkd/viri-energije-jedrska-energija.png" alt="Jedrska energija">
+            <div><span>100 %</span><strong>Jedrska energija</strong></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="join">
+        <div class="container join__inner">
+          <h3>Postanite že danes del brezogljične prihodnosti</h3>
+          <p>Elektrika brez CO<sub>2</sub> zmanjšuje vaš ogljični odtis in prispeva k varovanju okolja.</p>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="switch__track"><span></span></span>
+            <span class="switch__labels"><span>Dom</span><span>Podjetja</span></span>
+          </label>
+          <a class="btn btn--green btn--wide" href="#">Preklopite na elektriko brez CO<sub>2</sub></a>
+        </div>
+      </section>
+
+      <section class="news">
+        <div class="container">
+          <h2>Novice</h2>
+          <div class="news__grid">
+            <article class="news-card">
+              <img src="https://gen-i.si/media/mjufv1ht/bolgarija-bess_novica_2_naslovna_360x240px.png?width=360&height=240&v=1dd03b9e512cab0" alt="">
+              <time>23. 06. 2026</time>
+              <h5><a href="#">S tremi baterijskimi hranilniki se investicijsko širimo v Bolgarijo</a></h5>
+              <p>Z naložbo v Bolgariji nadaljujemo mednarodno rast in utrjujemo vlogo vodilnega regionalnega akterja na področju shranjevanja energije.</p>
+              <a class="arrow-link" href="#">Preberite več</a>
+            </article>
+            <article class="news-card">
+              <img src="https://gen-i.si/media/ll4fnodd/souporaba__naslovna_360x240-1.png?width=360&height=240&v=1dcf41fcd6ae310" alt="">
+              <time>22. 06. 2026</time>
+              <h5><a href="#">10 dejstev o souporabi energije: kako deluje prenos presežkov elektrike</a></h5>
+              <p>Z julijem 2026 v Sloveniji stopa v veljavo souporaba električne energije. Kaj to pomeni v praksi?</p>
+              <a class="arrow-link" href="#">Preberite več</a>
+            </article>
+            <article class="news-card">
+              <img src="https://gen-i.si/media/a4tg41dp/jzpplusmo-kranj_novica_72ppi_naslovna_360x240px-2.jpg?width=360&height=240&v=1dcffcfa10d0350" alt="">
+              <time>19. 06. 2026</time>
+              <h5><a href="#">Javno-zasebno partnerstvo kot motor trajnostnega razvoja</a></h5>
+              <p>Javno-zasebno partnerstvo je način sodelovanja, pri katerem skupaj z javnimi partnerji uresničujemo skupen cilj: razvoj trajnostnih energetskih rešitev.</p>
+              <a class="arrow-link" href="#">Preberite več</a>
+            </article>
+          </div>
+          <a class="arrow-link news__all" href="#">Poglejte vse</a>
+        </div>
+      </section>
+    </main>
+
+    <button class="scroll-top" type="button" aria-label="Na vrh" data-scroll-top>
+      <img src="https://gen-i.si/icons/circle-up.svg" alt="">
+    </button>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <nav class="footer__columns" aria-label="Noga">
+          <div>
+            <a class="footer__heading" href="#">O GEN-I</a>
+            <a href="#">Naša zgodba</a>
+            <a href="#">O nas</a>
+            <a href="#">Letna poročila</a>
+            <a href="#">Trgovanje</a>
+            <a href="#">Trajnostni razvoj</a>
+            <a href="#">Zaposlitev</a>
+          </div>
+          <div>
+            <a class="footer__heading" href="#">DOM</a>
+            <a href="#">Električna energija</a>
+            <a href="#">Zemeljski plin</a>
+            <a href="#">Trajnostne rešitve</a>
+          </div>
+          <div>
+            <a class="footer__heading" href="#">Podjetja</a>
+            <a href="#">Električna energija</a>
+            <a href="#">Zemeljski plin</a>
+            <a href="#">Trajnostne rešitve</a>
+            <a href="#">Velika podjetja in industrija</a>
+          </div>
+        </nav>
+
+        <div class="footer__links">
+          <a href="#">Zamenjava dobavitelja</a>
+          <a href="#">Podpora</a>
+          <a href="https://moj.gen-i.si/">Portal Moj GEN-I</a>
+          <a href="https://mojb2b.gen-i.si/">Portal Moj GEN-I B2B</a>
+          <a href="https://www.gen-isonce.si/">Gen-I Sonce</a>
+        </div>
+
+        <address class="footer__contact">
+          <a class="footer__heading" href="#">Kontakt</a>
+          <a class="phone" href="tel:0801558">
+            <img src="https://gen-i.si/icons/icon_phone.svg" alt="">
+            <img src="https://gen-i.si/media/bl0asj2j/phone_number.svg?width=552&height=368&v=1db929565d4f840" alt="080 1558">
+          </a>
+          <p>Ponedeljek-petek: od 8. do 20. ure<br>Sobota: od 8. do 14. ure<br>Nedelja in prazniki: zaprto</p>
+          <a class="newsletter" href="#">
+            <img src="https://gen-i.si/icons/icon_email.svg" alt="">
+            <span>Prijava na e-novice</span>
+          </a>
+          <div class="socials">
+            <a href="https://instagram.com/geni.doo"><img src="https://gen-i.si/media/miaj2yk4/icon_instagram.svg" alt="Instagram"></a>
+            <a href="https://www.facebook.com/genidoo"><img src="https://gen-i.si/media/kskjmwqs/icon_facebook.svg" alt="Facebook"></a>
+            <a href="https://www.linkedin.com/company/genidoo"><img src="https://gen-i.si/media/ggdamj5a/icon_linkedin.svg" alt="LinkedIn"></a>
+            <a href="https://www.youtube.com/user/pocenielektrika"><img src="https://gen-i.si/media/bh2nog34/icon_youtube.svg" alt="YouTube"></a>
+          </div>
+        </address>
+      </div>
+      <div class="container footer__bottom">
+        <a href="#">Varstvo osebnih podatkov</a>
+        <a href="#">Pravno obvestilo</a>
+        <a href="#">Piškotki</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
